@@ -1,0 +1,20 @@
+services:
+  api:
+    develop:
+      watch:
+        - action: sync+restart
+          path: .
+          target: /app
+          ignore:
+            - .env
+            - .env.*
+            - .git/
+            - .venv/
+            - venv/
+            - media/
+            - tests/
+            - node_modules/
+            - alembic/versions/
+            - "**/__pycache__/"
+        - action: rebuild
+          path: requirements.txt

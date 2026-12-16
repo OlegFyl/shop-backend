@@ -1,0 +1,132 @@
+.privacy-policy-page {
+    min-height: 60vh;
+    padding: 54px 24px 80px;
+    background: #f7f6f3;
+    color: #4f4a45;
+}
+
+.privacy-policy-document {
+    box-sizing: border-box;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 52px 64px;
+    border: 1px solid #e9e6e0;
+    border-radius: 16px;
+    background: #fffdfb;
+    box-shadow: 0 14px 40px rgb(65 50 38 / 5%);
+}
+
+.privacy-policy-heading {
+    margin-bottom: 30px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e9e3dc;
+    text-align: center;
+}
+
+.privacy-policy-eyebrow {
+    margin: 0 0 8px;
+    color: #a18a78;
+    font-size: 12px;
+    letter-spacing: 0.22em;
+}
+
+.privacy-policy-heading h1 {
+    margin: 0 0 8px;
+    font-size: 34px;
+}
+
+.privacy-policy-heading > p:last-child {
+    color: #8b837d;
+    font-size: 13px;
+}
+
+.privacy-policy-document > p,
+.privacy-policy-document section p,
+.privacy-policy-document li {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.privacy-policy-document > p {
+    margin: 0 0 26px;
+}
+
+.privacy-policy-document section {
+    margin-top: 28px;
+}
+
+.privacy-policy-document section h2 {
+    margin: 0 0 10px;
+    font-size: 21px;
+}
+
+.privacy-policy-document section p {
+    margin: 0 0 12px;
+}
+
+.privacy-policy-document ul {
+    display: grid;
+    gap: 8px;
+    margin: 10px 0 14px;
+    padding-left: 22px;
+}
+
+.privacy-policy-document a {
+    color: #785c48;
+    text-underline-offset: 3px;
+}
+
+.privacy-policy-draft-note {
+    margin-bottom: 26px;
+    padding: 15px 18px;
+    border: 1px solid #e7cda8;
+    border-radius: 10px;
+    background: #fff8ec;
+    color: #6c5336;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.privacy-policy-back-link {
+    display: inline-flex;
+    margin-top: 34px;
+    padding: 11px 18px;
+    border: 1px solid #c9b9aa;
+    border-radius: 999px;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease;
+}
+
+.privacy-policy-back-link:hover {
+    background: #f4eee8;
+}
+
+@media (max-width: 700px) {
+    .privacy-policy-page {
+        padding: 28px 14px 56px;
+    }
+
+    .privacy-policy-document {
+        padding: 30px 22px;
+        border-radius: 12px;
+    }
+
+    .privacy-policy-heading {
+        margin-bottom: 22px;
+        padding-bottom: 18px;
+    }
+
+    .privacy-policy-heading h1 {
+        font-size: 28px;
+    }
+
+    .privacy-policy-document section h2 {
+        font-size: 19px;
+    }
+
+    .privacy-policy-document > p,
+    .privacy-policy-document section p,
+    .privacy-policy-document li {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,26 @@
+:root {
+  --text: #55595d;
+  --text-h: #303438;
+  --bg: #fffdfd;
+  --border: #dedfdf;
+  --accent: #85898d;
+  --accent-bg: #e6e7e7;
+  --accent-border: #c9cbcc;
+
+  --sans: 'Jost', 'Montserrat', 'Segoe UI', Roboto, sans-serif;
+  --heading: 'Cormorant Garamond', Georgia, serif;
+  --hero-heading: 'Cormorant Garamond', Georgia, serif;
+  --card-title: 'Lora', Georgia, serif;
+
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

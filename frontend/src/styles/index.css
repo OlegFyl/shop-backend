@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500&family=Lora:wght@600&display=swap&subset=cyrillic');
+
+/* Общие стили: порядок важен */
+@import "./variable.css";
+@import "./global.css";
+@import "./layout.css";

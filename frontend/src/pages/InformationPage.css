@@ -1,0 +1,87 @@
+.information-page {
+    min-height: 60vh;
+    padding: 60px 24px 80px;
+    background: #f7f6f3;
+    color: #35332f;
+}
+
+.information-heading {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.information-heading h1 {
+    margin: 0 0 16px;
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.information-heading p {
+    margin: 0;
+    color: #77736d;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.information-placeholder {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 30px;
+    text-align: center;
+    background: #fdfcf9;
+    border: 1px solid #e9e6e0;
+    border-radius: 14px;
+}
+
+.information-placeholder h2 {
+    margin: 0 0 14px;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.information-placeholder p {
+    margin: 0;
+    color: #88837c;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.information-policy-link {
+    display: inline-flex;
+    margin-top: 24px;
+    padding: 11px 20px;
+    border: 1px solid #c9b9aa;
+    border-radius: 999px;
+    color: #514943;
+    text-decoration: none;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.information-policy-link:hover {
+    background: #f4eee8;
+    border-color: #ad927d;
+}
+
+@media (max-width: 600px) {
+    .information-page {
+        padding: 40px 16px 60px;
+    }
+
+    .information-heading h1 {
+        font-size: 26px;
+    }
+
+    .information-heading p {
+        font-size: 14px;
+    }
+
+    .information-placeholder {
+        padding: 45px 20px;
+    }
+
+    .information-placeholder h2 {
+        font-size: 19px;
+    }
+}

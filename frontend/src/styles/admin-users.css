@@ -1,0 +1,636 @@
+/* Контейнер таблицы */
+.admin-users-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: #fff;
+    border: 1px solid #e8edf2;
+    border-radius: 12px;
+}
+
+/* Таблица */
+.admin-users-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Заголовки */
+.admin-users-table thead {
+    background: #f5f7fa;
+}
+
+.admin-users-table th {
+    padding: 15px 16px;
+    color: #778596;
+    font-weight: 500;
+    white-space: nowrap;
+    border-bottom: 1px solid #e8edf2;
+}
+
+/* Ячейки */
+.admin-users-table td {
+    padding: 15px 16px;
+    color: #465363;
+    border-bottom: 1px solid #edf0f4;
+    white-space: nowrap;
+}
+
+/* Последняя строка */
+.admin-users-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Наведение */
+.admin-users-table tbody tr {
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.admin-users-table tbody tr:hover {
+    background: #f7f9fc;
+}
+
+/* Пустой список */
+.admin-users-empty {
+    padding: 24px;
+    text-align: center;
+    color: #929daa;
+    font-size: 14px;
+}
+
+/* Панель пользователя */
+.admin-user-details {
+    margin-top: 24px;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #e8edf2;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(50, 65, 80, 0.04);
+}
+
+/* Заголовок панели */
+.admin-user-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.admin-user-details-header h2 {
+    margin: 0;
+    color: #354253;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+/* Информация о пользователе */
+.admin-user-details>p {
+    margin: 10px 0;
+    color: #647284;
+    font-size: 14px;
+}
+
+/* Общие стили кнопок */
+.admin-user-details button {
+    padding: 9px 15px;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    background: #f7f9fb;
+    color: #526477;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.admin-user-details button:hover {
+    background: #edf2f7;
+}
+
+/* Блокировка */
+.admin-user-details .admin-user-block-button {
+    margin-right: 10px;
+    border-color: #f0d6d6;
+    background: #fff5f5;
+    color: #b65d5d;
+}
+
+.admin-user-details .admin-user-block-button:hover {
+    background: #fdeaea;
+}
+
+/* Разблокировка */
+.admin-user-details .admin-user-unblock-button {
+    margin-right: 10px;
+    border-color: #d5e9dc;
+    background: #f1faf4;
+    color: #548b68;
+}
+
+.admin-user-details .admin-user-unblock-button:hover {
+    background: #e5f5ea;
+}
+
+/* Сброс пароля */
+.admin-user-details .admin-user-reset-button {
+    border-color: #d8e3ef;
+    background: #f1f6fb;
+    color: #5c7897;
+}
+
+.admin-user-details .admin-user-reset-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Затемнение фона */
+.admin-user-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: flex-end;
+    background: rgba(35, 45, 56, 0.38);
+    backdrop-filter: blur(3px);
+}
+
+/* Боковая панель */
+.admin-user-panel {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 480px;
+    height: 100%;
+    box-sizing: border-box;
+    overflow-y: auto;
+    background: #fff;
+    box-shadow: -12px 0 36px rgba(35, 45, 56, 0.13);
+    animation: userPanelIn 0.22s ease;
+}
+
+@keyframes userPanelIn {
+    from {
+        transform: translateX(28px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Заголовок панели */
+.admin-user-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 18px 22px;
+    border-bottom: 1px solid #e8edf1;
+}
+
+.admin-user-panel-header h2 {
+    margin: 0 0 3px;
+    color: #303943;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.admin-user-panel-header p {
+    margin: 0;
+    color: #8a95a0;
+    font-size: 12px;
+}
+
+/* Кнопка закрытия */
+.admin-user-panel-header button {
+    flex-shrink: 0;
+    padding: 8px 13px;
+    border: 1px solid #dce3e9;
+    border-radius: 8px;
+    background: #f6f8fa;
+    color: #5f7182;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.admin-user-panel-header button:hover {
+    background: #edf2f6;
+}
+
+/* Содержимое панели */
+.admin-user-details {
+    flex: 1;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+/* Основная информация */
+.admin-user-details>p {
+    margin: 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #edf0f3;
+    color: #596675;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Кнопки действий */
+.admin-user-details button {
+    width: auto;
+    min-height: 40px;
+    padding: 9px 15px;
+    border: 1px solid #dce4ec;
+    border-radius: 9px;
+    background: #f5f8fb;
+    color: #526477;
+    font-family: "Jost", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-user-details button:hover {
+    background: #eaf0f6;
+}
+
+/* История заказов */
+.admin-user-orders {
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid #e8edf1;
+}
+
+.admin-user-orders h3 {
+    margin: 0 0 16px;
+    color: #394653;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.admin-user-orders>p {
+    color: #84909c;
+    font-size: 14px;
+}
+
+/* Блокировка пользователя */
+.admin-user-details .admin-user-block-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 43px;
+    margin-top: 18px;
+    border: 1px solid #efd0d0;
+    border-radius: 9px;
+    background: #fff3f3;
+    color: #bd6666;
+    font-family: "Jost", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.admin-user-details .admin-user-block-button:hover {
+    background: #fde7e7;
+    border-color: #e6bcbc;
+}
+
+/* Разблокировка пользователя */
+.admin-user-details .admin-user-unblock-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 43px;
+    margin-top: 18px;
+    border: 1px solid #cfe5d5;
+    border-radius: 9px;
+    background: #f0faf3;
+    color: #548b65;
+    font-family: "Jost", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.admin-user-details .admin-user-unblock-button:hover {
+    background: #e2f4e7;
+    border-color: #b5d9bf;
+}
+
+/* Сброс пароля */
+.admin-user-details .admin-user-reset-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 43px;
+    margin-top: 10px;
+    border: 1px solid #d2dfed;
+    border-radius: 9px;
+    background: #f0f6fc;
+    color: #617f9e;
+    font-family: "Jost", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.admin-user-details .admin-user-reset-button:hover {
+    background: #e4eff9;
+    border-color: #b9cde0;
+}
+
+.admin-user-details button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Затемнение для подтверждения */
+.admin-user-confirm-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(35, 45, 56, 0.42);
+    backdrop-filter: blur(3px);
+}
+
+/* Модальное окно */
+.admin-user-confirm-modal {
+    width: 100%;
+    max-width: 420px;
+    padding: 26px;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #e8edf1;
+    border-radius: 16px;
+    box-shadow: 0 15px 45px rgba(35, 45, 56, 0.16);
+    animation: confirmModalIn 0.2s ease;
+}
+
+@keyframes confirmModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.admin-user-confirm-modal h3 {
+    margin: 0 0 12px;
+    color: #354253;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.admin-user-confirm-modal p {
+    margin: 0;
+    color: #7b8793;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.admin-user-confirm-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 26px;
+}
+
+.admin-user-confirm-actions button {
+    min-width: 115px;
+    min-height: 40px;
+    padding: 9px 15px;
+    border-radius: 9px;
+    font-family: "Jost", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-user-confirm-cancel {
+    border: 1px solid #dce3e9;
+    background: #f7f9fb;
+    color: #657383;
+}
+
+.admin-user-confirm-cancel:hover {
+    background: #edf1f5;
+}
+
+.admin-user-confirm-block {
+    border: 1px solid #e8caca;
+    background: #fff1f1;
+    color: #b65e5e;
+}
+
+.admin-user-confirm-block:hover {
+    background: #fde4e4;
+}
+
+.admin-user-confirm-unblock {
+    border: 1px solid #cfe3d4;
+    background: #eff9f2;
+    color: #548b65;
+}
+
+.admin-user-confirm-unblock:hover {
+    background: #e1f3e6;
+}
+
+/* Search users */
+.admin-users .admin-users-controls {
+    display: flex;
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.admin-users .admin-users-controls input {
+    width: 100%;
+    max-width: 520px;
+    min-width: 0;
+    height: 46px;
+    box-sizing: border-box;
+    padding: 0 16px;
+
+    border: 1px solid #d7e0e7;
+    border-radius: 20px;
+
+    background: #fff;
+    color: #394653;
+
+    font-family: "Jost", sans-serif;
+    font-size: 14px;
+
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.admin-users .admin-users-controls input:focus {
+    border-color: #91a9bd;
+    box-shadow: 0 0 0 3px rgba(111, 143, 170, .13);
+}
+
+.admin-users .admin-users-controls input::placeholder {
+    color: #929eaa;
+}
+
+/* =====================================
+   MOBILE USERS CARDS
+===================================== */
+
+@media (max-width: 600px) {
+    .admin-users {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Убираем горизонтальную таблицу */
+    .admin-users-table-wrapper {
+        overflow: visible;
+        border: none;
+        background: transparent;
+    }
+
+    .admin-users-table {
+        display: block;
+        width: 100%;
+    }
+
+    .admin-users-table thead {
+        display: none;
+    }
+
+    .admin-users-table tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .admin-users-table tbody tr {
+        display: block;
+        padding: 10px 15px;
+        border: 1px solid #e2e8ed;
+        border-radius: 13px;
+        background: #fff;
+        box-shadow: 0 2px 8px rgba(45, 58, 70, .035);
+        cursor: pointer;
+    }
+
+    .admin-users-table td {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 9px 0;
+        border-top: 1px solid #edf0f3;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        text-align: right;
+        font-size: 13px;
+    }
+
+    .admin-users-table td:first-child {
+        border-top: none;
+        font-weight: 700;
+    }
+
+    .admin-users-table td::before {
+        content: attr(data-label);
+        flex-shrink: 0;
+        color: #8995a1;
+        font-size: 12px;
+        font-weight: 600;
+        text-align: left;
+    }
+}
+
+/* Подсказка на карточке пользователя */
+.admin-user-card-hint {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .admin-users-table td.admin-user-card-hint {
+        display: block;
+        margin-top: 5px;
+        padding-top: 12px;
+        border-top: 1px solid #edf0f3;
+
+        color: #7893aa;
+        font-size: 12px;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .admin-users-table tbody tr {
+        cursor: pointer;
+        transition: border-color .2s ease, box-shadow .2s ease;
+    }
+
+    .admin-users-table tbody tr:active {
+        border-color: #a8bdcf;
+        box-shadow: 0 3px 12px rgba(80, 110, 135, .12);
+    }
+}
+
+/* Mobile user panel */
+@media (max-width: 600px) {
+    .admin-user-panel {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .admin-user-panel-header {
+        padding: 16px 18px;
+        gap: 10px;
+    }
+
+    .admin-user-panel-header h2 {
+        font-size: 22px;
+    }
+
+    .admin-user-panel-header button {
+        min-height: 42px;
+        padding: 9px 12px;
+    }
+
+    .admin-user-panel>p {
+        margin-left: 18px;
+        margin-right: 18px;
+    }
+
+    .admin-user-panel>button {
+        min-height: 48px;
+        margin-left: 18px;
+        margin-right: 18px;
+        width: calc(100% - 36px);
+    }
+
+    .admin-user-orders {
+        margin: 24px 18px 0;
+    }
+}
+
+/* Защита от автоматического увеличения страницы на iOS */
+@media (max-width: 700px) {
+
+    .admin-users input,
+    .admin-users select,
+    .admin-users textarea {
+        font-size: 16px;
+    }
+}

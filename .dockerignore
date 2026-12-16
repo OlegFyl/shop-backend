@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+venv-linux/
+
+# Environment
+.env
+.env.*
+!.env.example
+.venv-linux/
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+
+# Tests
+tests/
+
+# Local data
+/media/
+Backup_DB/
+redis-data/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+*.bak
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
