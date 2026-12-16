@@ -6,17 +6,17 @@ Create Date: 2026-12-06 16:28:44.359519
 
 """
 
-from typing import Sequence, Union
+from typing import Sequence, Union  # noqa: I001, UP035
 
-from alembic import op
-import sqlalchemy as sa
+from alembic import op # pyright: ignore[reportMissingImports]
+import sqlalchemy as sa # pyright: ignore[reportMissingImports]  # noqa: F401
 
 
 # revision identifiers, used by Alembic.
 revision: str = "f90ce6c20759"
-down_revision: Union[str, Sequence[str], None] = "a21681990d6f"
-branch_labels: Union[str, Sequence[str], None] = None
-depends_on: Union[str, Sequence[str], None] = None
+down_revision: Union[str, Sequence[str], None] = "a21681990d6f"  # noqa: UP007
+branch_labels: Union[str, Sequence[str], None] = None  # noqa: UP007
+depends_on: Union[str, Sequence[str], None] = None  # noqa: UP007
 
 
 def upgrade() -> None:
